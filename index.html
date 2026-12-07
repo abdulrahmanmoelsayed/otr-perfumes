@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f6f1">
+
+    <title>OTR Perfumes | عطرك، حكايتك</title>
+    <meta name="description" content="اكتشف مجموعتنا المختارة من العطور المميزة مع OTR Perfumes.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="announcement">
+        <span>✦</span>
+        توصيل مجاني للطلبات فوق 1500 جنيه
+        <span>✦</span>
+    </div>
+
+    <header class="header">
+        <a class="logo" href="#home" aria-label="OTR Perfumes الرئيسية">
+            OTR<span>.</span>
+            <small>PERFUMES</small>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="القائمة الرئيسية">
+            <a href="#home">الرئيسية</a>
+            <a href="#products">اكتشف العطور</a>
+            <a href="#collections">مجموعاتنا</a>
+            <a href="#about">قصتنا</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-button" id="searchToggle" aria-label="البحث عن عطر" title="البحث">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+            </button>
+
+            <button class="icon-button favorite-shortcut" id="favoritesToggle" aria-label="عرض المفضلة" title="المفضلة">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.6 4.6 0 0 1 12 6.6a4.6 4.6 0 0 1 8.8 2.2Z"/></svg>
+                <span class="tiny-count" id="favoriteCount">0</span>
+            </button>
+
+            <button class="cart-button" id="cartToggle" aria-label="فتح سلة المشتريات">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 1.9-1.5L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+                <span>السلة</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <span class="eyebrow"><span class="eyebrow-line"></span> فن اختيار العطر المثالي</span>
+
+                <h1>ليس مجرد عطر،<br>بل <em>بصمتك الخاصة.</em></h1>
+
+                <p class="hero-description">
+                    اكتشف روائح صُممت لترافق لحظاتك المميزة.
+                    اختيارات أنيقة، تفاصيل مدروسة، وشخصية لا تُنسى.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button button-dark" href="#products">
+                        اكتشف العطور <span aria-hidden="true">←</span>
+                    </a>
+                    <a class="text-link" href="#about">اكتشف قصتنا ↙</a>
+                </div>
+
+                <div class="hero-proof">
+                    <div class="proof-avatars" aria-hidden="true">
+                        <span>ع</span><span>م</span><span>ن</span>
+                    </div>
+                    <div>
+                        <strong>ذوقك يستحق الأفضل</strong>
+                        <p>تشكيلة مختارة بعناية</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-wrap">
+                    <img
+                        src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1200&q=85"
+                        alt="مجموعة عطور بتصميم أنيق"
+                        fetchpriority="high"
+                    >
+                    <div class="image-label">
+                        <span>THE SIGNATURE EDIT</span>
+                        <strong>أناقة في كل تفصيلة</strong>
+                    </div>
+                </div>
+
+                <div class="hero-stamp" aria-label="اكتشف عطرك">
+                    <span>DISCOVER</span>
+                    <strong>YOUR<br>SCENT</strong>
+                    <span>✳</span>
+                </div>
+                <span class="hero-decoration" aria-hidden="true">OTR / 01</span>
+            </div>
+        </section>
+
+        <section class="trust-strip" aria-label="مميزات المتجر">
+            <div class="trust-item">
+                <span class="trust-icon">✳</span>
+                <div><strong>اختيارات بعناية</strong><small>روائح تناسب ذوقك</small></div>
+            </div>
+            <div class="trust-item">
+                <span class="trust-icon">◇</span>
+                <div><strong>تجربة تسوق سهلة</strong><small>من البداية حتى الطلب</small></div>
+            </div>
+            <div class="trust-item">
+                <span class="trust-icon">♧</span>
+                <div><strong>تغليف أنيق</strong><small>اهتمام بأدق التفاصيل</small></div>
+            </div>
+            <div class="trust-item">
+                <span class="trust-icon">↗</span>
+                <div><strong>توصيل للمنزل</strong><small>تفاصيل التوصيل عند الطلب</small></div>
+            </div>
+        </section>
+
+        <section class="products-section section-pad" id="products">
+            <div class="section-top">
+                <div>
+                    <span class="eyebrow">THE COLLECTION</span>
+                    <h2>اعثر على عطرك</h2>
+                    <p class="section-description">كل شخصية لها رائحة تشبهها.</p>
+                </div>
+                <span class="product-total" id="productTotal">8 عطور</span>
+            </div>
+
+            <div class="catalog-toolbar">
+                <div class="category-filters" id="categoryFilters" aria-label="تصفية حسب النوع">
+                    <button class="filter-button active" data-category="all" aria-pressed="true">جميع العطور</button>
+                    <button class="filter-button" data-category="men" aria-pressed="false">رجالي</button>
+                    <button class="filter-button" data-category="women" aria-pressed="false">نسائي</button>
+                    <button class="filter-button" data-category="unisex" aria-pressed="false">مشترك</button>
+                    <button class="filter-button" data-category="sale" aria-pressed="false">العروض</button>
+                </div>
+
+                <div class="catalog-tools">
+                    <label class="search-field">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+                        <input type="search" id="searchInput" placeholder="ابحث عن عطر..." aria-label="ابحث عن عطر">
+                        <button id="clearSearch" class="clear-search" type="button" aria-label="مسح البحث" hidden>×</button>
+                    </label>
+
+                    <label class="sort-field">
+                        <span class="sr-only">ترتيب المنتجات</span>
+                        <select id="sortSelect">
+                            <option value="featured">ترتيب حسب: المميز</option>
+                            <option value="price-asc">السعر: من الأقل</option>
+                            <option value="price-desc">السعر: من الأعلى</option>
+                            <option value="rating">الأعلى تقييمًا</option>
+                            <option value="name">الاسم: أبجديًا</option>
+                        </select>
+                    </label>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+            <div class="empty-state" id="emptyMessage" hidden>
+                <span>⌕</span>
+                <h3>لم نعثر على عطرك</h3>
+                <p>جرّب كلمة بحث مختلفة أو غيّر التصنيف.</p>
+                <button class="button button-dark" id="resetFilters">عرض جميع العطور</button>
+            </div>
+        </section>
+
+        <section class="editorial" id="collections">
+            <div class="editorial-image">
+                <img
+                    src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1000&q=85"
+                    alt="تفاصيل زجاجة عطر بتصميم فاخر"
+                    loading="lazy"
+                >
+                <span class="editorial-image-caption">THE ART OF PERFUMERY</span>
+            </div>
+            <div class="editorial-copy">
+                <span class="eyebrow">OUR PHILOSOPHY</span>
+                <h2>الرائحة الأولى<br>تُلفت الانتباه.<br><em>والذكرى تبقى.</em></h2>
+                <p>
+                    نؤمن أن اختيار العطر تجربة شخصية.
+                    لهذا صُممت OTR لتساعدك على اكتشاف الروائح
+                    التي تعكس أسلوبك وتناسب لحظاتك.
+                </p>
+                <a class="text-link" href="#products">تصفّح المجموعة <span>←</span></a>
+            </div>
+        </section>
+
+        <section class="newsletter section-pad">
+            <span class="eyebrow">A NOTE FROM OTR</span>
+            <h2>رسالة صغيرة من عالم العطور.</h2>
+            <p>اكتشف المجموعات الجديدة والعروض المميزة.</p>
+
+            <form class="newsletter-form" id="newsletterForm">
+                <label class="sr-only" for="newsletterEmail">بريدك الإلكتروني</label>
+                <input type="email" id="newsletterEmail" placeholder="أدخل بريدك الإلكتروني" required>
+                <button class="button button-dark" type="submit">ابقَ على اطلاع <span>←</span></button>
+            </form>
+            <p class="newsletter-message" id="newsletterMessage" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="footer" id="about">
+        <div class="footer-main">
+            <div>
+                <a class="logo footer-logo" href="#home">OTR<span>.</span><small>PERFUMES</small></a>
+                <p>رائحتك. أسلوبك. حكايتك.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">الرئيسية</a>
+                <a href="#products">العطور</a>
+                <a href="#collections">مجموعاتنا</a>
+                <a href="#about">قصتنا</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 OTR Perfumes</span>
+            <span>صُمم بعناية، ليبقى في الذاكرة.</span>
+        </div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="سلة المشتريات" aria-hidden="true" inert>
+        <div class="drawer-header">
+            <div><span class="eyebrow">YOUR SELECTION</span><h2>سلة مشترياتك</h2></div>
+            <button class="close-button" id="closeCart" aria-label="إغلاق السلة">×</button>
+        </div>
+
+        <div class="delivery-progress" id="deliveryProgress"></div>
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="drawer-footer">
+            <div class="cart-summary-row"><span>قيمة المنتجات</span><strong id="cartSubtotal">0 ج.م</strong></div>
+            <div class="cart-summary-row"><span>التوصيل</span><strong id="deliveryCost">—</strong></div>
+            <div class="cart-summary-row total-row"><span>الإجمالي</span><strong id="cartTotal">0 ج.م</strong></div>
+            <button class="button button-dark checkout-button" id="checkoutButton">متابعة الطلب <span>←</span></button>
+            <p class="drawer-note">لن يتم خصم أي مبلغ من خلال هذا النموذج.</p>
+        </div>
+    </aside>
+
+    <section class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" aria-hidden="true" inert>
+        <div class="checkout-heading">
+            <div><span class="eyebrow">ALMOST YOURS</span><h2 id="checkoutTitle">تفاصيل التوصيل</h2></div>
+            <button class="close-button" id="closeCheckout" aria-label="إغلاق">×</button>
+        </div>
+
+        <p class="checkout-intro">أدخل بياناتك لتجهيز رسالة طلبك عبر واتساب.</p>
+
+        <form id="checkoutForm">
+            <label for="customerName">الاسم بالكامل</label>
+            <input id="customerName" name="name" autocomplete="name" required maxlength="100" placeholder="اسمك بالكامل">
+
+            <label for="customerPhone">رقم الهاتف</label>
+            <input id="customerPhone" name="phone" type="tel" autocomplete="tel" required maxlength="25" placeholder="رقم يمكن التواصل معك عليه">
+
+            <label for="customerAddress">عنوان التوصيل</label>
+            <textarea id="customerAddress" name="address" autocomplete="street-address" required maxlength="500" rows="3" placeholder="المحافظة، المنطقة، الشارع، وأي تفاصيل إضافية"></textarea>
+
+            <label for="customerNotes">ملاحظات إضافية <span>(اختياري)</span></label>
+            <textarea id="customerNotes" name="notes" maxlength="500" rows="2" placeholder="أي تعليمات للتوصيل"></textarea>
+
+            <div class="checkout-order-summary" id="checkoutSummary"></div>
+            <p class="checkout-error" id="checkoutError" role="alert"></p>
+            <button class="button button-dark checkout-submit" type="submit">تجهيز الطلب عبر واتساب ↗</button>
+            <p class="drawer-note">تأكد من بياناتك قبل إرسال الطلب. لا يوجد دفع إلكتروني في هذه النسخة.</p>
+        </form>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
+```
